@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=ChatBotGUI
+comment1.params=
+comment1.target=ChatBotGUI()
+comment10.params=text
+comment10.target=void\ appendBotLine(java.lang.String)
+comment11.params=message
+comment11.target=void\ showError(java.lang.String)
+comment2.params=panel\ c\ labelText\ field\ row
+comment2.target=void\ addFormRow(javax.swing.JPanel,\ java.awt.GridBagConstraints,\ java.lang.String,\ java.awt.Component,\ int)
+comment3.params=
+comment3.target=void\ registerUser()
+comment4.params=
+comment4.target=void\ loginUser()
+comment5.params=role
+comment5.target=ChatBot\ createBot(java.lang.String)
+comment6.params=
+comment6.target=void\ sendMessage()
+comment7.params=
+comment7.target=void\ runQuiz()
+comment8.params=
+comment8.target=java.lang.String\ botFarewell()
+comment9.params=text
+comment9.target=void\ appendUserLine(java.lang.String)
+numComments=12

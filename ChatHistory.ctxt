@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=ChatHistory
+comment1.params=text
+comment1.target=void\ save(java.lang.String)
+comment2.params=userText\ botText
+comment2.target=void\ saveConversation(java.lang.String,\ java.lang.String)
+numComments=3
